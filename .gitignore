@@ -3,6 +3,20 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+# Folders
+archive/
+archive/**
+figures/
+figures/**
+Paper1/
+Paper1/**
+
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+
 # C extensions
 *.so
 
